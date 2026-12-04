@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-Open-source **Claude Code hooks, subagents and statuslines**: hook guards and formatters, specialist agent collections, usage and context status bars, and the tools that manage them. 260 repos, each one read and security-graded by [Agent Skills Hub (agentskillshub.top)](https://agentskillshub.top).
+Open-source **Claude Code hooks, subagents and statuslines**: hook guards and formatters, specialist agent collections, usage and context status bars, and the tools that manage them. 261 repos, each one read and security-graded by [Agent Skills Hub (agentskillshub.top)](https://agentskillshub.top).
 
 Live page with filters: **[https://agentskillshub.top/best/claude-code-hooks/](https://agentskillshub.top/best/claude-code-hooks/)** · refreshed every 8 hours
 
@@ -30,11 +30,11 @@ Whichever you pick: Claude Code's own prompts stopped 7 of 8 with no hook at all
 <tr>
 <td align="center" valign="top" width="33%"><b>🪝 Hooks</b><br><sub>51 repos</sub><br><br><a href="https://github.com/karlkfi/claude-bouncer"><img src="assets/previews/karlkfi__claude-bouncer.jpg" width="260" alt="karlkfi/claude-bouncer"></a><br><sub>Scripts that run on tool use, prompts or stop: guards, formatters, notifications.</sub><br><a href="#type-hooks"><b>View the list →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🤖 Subagents</b><br><sub>15 repos</sub><br><br><sub>Specialist agents with their own prompt and tools, and their orchestration.</sub><br><a href="#type-subagents"><b>View the list →</b></a></td>
-<td align="center" valign="top" width="33%"><b>📊 Statuslines</b><br><sub>103 repos</sub><br><br><a href="https://github.com/thingineeer/claude-cat"><img src="assets/previews/thingineeer__claude-cat.gif" width="260" alt="thingineeer/claude-cat"></a><br><sub>What the status bar shows: usage, cost, context, git, model.</sub><br><a href="#type-statusline"><b>View the list →</b></a></td>
+<td align="center" valign="top" width="33%"><b>📊 Statuslines</b><br><sub>102 repos</sub><br><br><a href="https://github.com/thingineeer/claude-cat"><img src="assets/previews/thingineeer__claude-cat.gif" width="260" alt="thingineeer/claude-cat"></a><br><sub>What the status bar shows: usage, cost, context, git, model.</sub><br><a href="#type-statusline"><b>View the list →</b></a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><b>📚 Collections</b><br><sub>31 repos</sub><br><br><a href="https://github.com/event4u-app/agent-config"><img src="assets/previews/event4u-app__agent-config.gif" width="260" alt="event4u-app/agent-config"></a><br><sub>Large bundles of hooks, agents, commands and settings.</sub><br><a href="#type-collection"><b>View the list →</b></a></td>
-<td align="center" valign="top" width="33%"><b>🛠 Tooling</b><br><sub>60 repos</sub><br><br><a href="https://github.com/Spobi/context-carwash"><img src="assets/previews/Spobi__context-carwash.gif" width="260" alt="Spobi/context-carwash"></a><br><sub>Create, install, test and manage hooks, subagents and statuslines.</sub><br><a href="#type-tooling"><b>View the list →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🛠 Tooling</b><br><sub>62 repos</sub><br><br><a href="https://github.com/Spobi/context-carwash"><img src="assets/previews/Spobi__context-carwash.gif" width="260" alt="Spobi/context-carwash"></a><br><sub>Create, install, test and manage hooks, subagents and statuslines.</sub><br><a href="#type-tooling"><b>View the list →</b></a></td>
 </tr>
 </table>
 
@@ -43,9 +43,9 @@ Whichever you pick: Claude Code's own prompts stopped 7 of 8 with no hook at all
 - [🧪 Tested end to end](#tested)
 - [🪝 Hooks](#type-hooks) (51)
 - [🤖 Subagents](#type-subagents) (15)
-- [📊 Statuslines](#type-statusline) (103)
+- [📊 Statuslines](#type-statusline) (102)
 - [📚 Collections](#type-collection) (31)
-- [🛠 Tooling](#type-tooling) (60)
+- [🛠 Tooling](#type-tooling) (62)
 
 ## How a repo gets on the list
 
@@ -89,18 +89,18 @@ On 2026-10-10 we installed 12 of these guard hooks, one at a time, in a throwawa
 |---|---:|---|---|
 | [disler/claude-code-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery) | 4.0k | Master Claude Code Hooks | [SAFE](https://agentskillshub.top/skill/disler/claude-code-hooks-mastery/) |
 | [severity1/claude-code-prompt-improver](https://github.com/severity1/claude-code-prompt-improver) | 2.0k | Intelligent prompt improver hook for Claude Code. Type vibes, ship precision. | [SAFE](https://agentskillshub.top/skill/severity1/claude-code-prompt-improver/) |
-| [karanb192/claude-code-hooks](https://github.com/karanb192/claude-code-hooks) | 591 | 🪝 Claude Code hooks + an installable plugin marketplace: safety, cost, observability, productivity. | [SAFE](https://agentskillshub.top/skill/karanb192/claude-code-hooks/) |
+| [karanb192/claude-code-hooks](https://github.com/karanb192/claude-code-hooks) | 592 | 🪝 Claude Code hooks + an installable plugin marketplace: safety, cost, observability, productivity. | [SAFE](https://agentskillshub.top/skill/karanb192/claude-code-hooks/) |
 | [shanraisshan/claude-code-hooks](https://github.com/shanraisshan/claude-code-hooks) | 575 | claude code hooks - adding voice on each hook | [SAFE](https://agentskillshub.top/skill/shanraisshan/claude-code-hooks/) |
 | [IyadhKhalfallah/clauditor](https://github.com/IyadhKhalfallah/clauditor) | 430 | Stop Claude Code from burning through your quota in 20 minutes. Auto-rotates oversized sessions and preserves context. | [SAFE](https://agentskillshub.top/skill/IyadhKhalfallah/clauditor/) |
-| [zxdxjtu/claudecode-rule2hook](https://github.com/zxdxjtu/claudecode-rule2hook) | 400 | Transform natural language project rules into Claude Code automation hooks - Write rules in plain English and let Claude automatically generate power… | [SAFE](https://agentskillshub.top/skill/zxdxjtu/claudecode-rule2hook/) |
-| [johnlindquist/claude-hooks](https://github.com/johnlindquist/claude-hooks) | 399 |  | [SAFE](https://agentskillshub.top/skill/johnlindquist/claude-hooks/) |
+| [zxdxjtu/claudecode-rule2hook](https://github.com/zxdxjtu/claudecode-rule2hook) | 399 | Transform natural language project rules into Claude Code automation hooks - Write rules in plain English and let Claude automatically generate power… | [SAFE](https://agentskillshub.top/skill/zxdxjtu/claudecode-rule2hook/) |
+| [johnlindquist/claude-hooks](https://github.com/johnlindquist/claude-hooks) | 398 |  | [SAFE](https://agentskillshub.top/skill/johnlindquist/claude-hooks/) |
 | [alexfazio/plankton](https://github.com/alexfazio/plankton) | 380 | Write-time code quality enforcement system for Claude Code. Every file edit triggers automated formatting and linting through fast Rust-based linters… | [SAFE](https://agentskillshub.top/skill/alexfazio/plankton/) |
-| [nesaminua/claude-code-lsp-enforcement-kit](https://github.com/nesaminua/claude-code-lsp-enforcement-kit) | 345 | Hooks that force Claude Code to use LSP instead of Grep for code navigation. Saves ~80% tokens | [SAFE](https://agentskillshub.top/skill/nesaminua/claude-code-lsp-enforcement-kit/) |
+| [nesaminua/claude-code-lsp-enforcement-kit](https://github.com/nesaminua/claude-code-lsp-enforcement-kit) | 346 | Hooks that force Claude Code to use LSP instead of Grep for code navigation. Saves ~80% tokens | [SAFE](https://agentskillshub.top/skill/nesaminua/claude-code-lsp-enforcement-kit/) |
 | [win4r/claude-code-hooks](https://github.com/win4r/claude-code-hooks) | 335 |  | [SAFE](https://agentskillshub.top/skill/win4r/claude-code-hooks/) |
+| [minorun365/claude-code-japanese-guard](https://github.com/minorun365/claude-code-japanese-guard) | 302 | 応答が英語になったら日本語で書き直させる Claude Code の Stop hook | [SAFE](https://agentskillshub.top/skill/minorun365/claude-code-japanese-guard/) |
 | [bobek-balinek/claude-lamp](https://github.com/bobek-balinek/claude-lamp) | 296 | Claude hooks integration with Moonside lamps | [SAFE](https://agentskillshub.top/skill/bobek-balinek/claude-lamp/) |
-| [minorun365/claude-code-japanese-guard](https://github.com/minorun365/claude-code-japanese-guard) | 295 | 応答が英語になったら日本語で書き直させる Claude Code の Stop hook | [SAFE](https://agentskillshub.top/skill/minorun365/claude-code-japanese-guard/) |
 | [lasso-security/claude-hooks](https://github.com/lasso-security/claude-hooks) | 272 | Lasso security integrations for Claude Code, including prompt-injection defenses | [CAUTION](https://agentskillshub.top/skill/lasso-security/claude-hooks/) |
-| [cso1z/claude-ip-guard](https://github.com/cso1z/claude-ip-guard) | 252 | A Claude Code hook plugin for IP-based access control · 防 Claude 封号 · Claude IP 检测 · IP 地理位置拦截 · Claude 账号保护 | [SAFE](https://agentskillshub.top/skill/cso1z/claude-ip-guard/) |
+| [cso1z/claude-ip-guard](https://github.com/cso1z/claude-ip-guard) | 253 | A Claude Code hook plugin for IP-based access control · 防 Claude 封号 · Claude IP 检测 · IP 地理位置拦截 · Claude 账号保护 | [SAFE](https://agentskillshub.top/skill/cso1z/claude-ip-guard/) |
 | [ldayton/Dippy](https://github.com/ldayton/Dippy) | 245 | 🐤 Less permission fatigue, more momentum. Dippy knows what’s safe to run and keeps Claude on track when plans change. | [SAFE](https://agentskillshub.top/skill/ldayton/Dippy/) |
 | [BotchetDig/workout-gate](https://github.com/BotchetDig/workout-gate) | 222 | A Claude Code hook that blocks your prompt until you do your push-ups, counted live via webcam. Random reps, session-persistent debt (no closing the… | [SAFE](https://agentskillshub.top/skill/BotchetDig/workout-gate/) |
 | [juanandresgs/claude-ctrl](https://github.com/juanandresgs/claude-ctrl) | 192 | DEPRECATED / UNMAINTAINED — historical reference only. Do not install or rely on this project. | [SAFE](https://agentskillshub.top/skill/juanandresgs/claude-ctrl/) |
@@ -108,7 +108,7 @@ On 2026-10-10 we installed 12 of these guard hooks, one at a time, in a throwawa
 | [ssssssanjiu/clawd-conduit](https://github.com/ssssssanjiu/clawd-conduit) | 175 | Full-lifecycle wiring between Claude Code and the Clawd on Desk pet — all 15 hook events, with permission prompts answered straight from the desktop | [SAFE](https://agentskillshub.top/skill/ssssssanjiu/clawd-conduit/) |
 | [yifanzz/claude-code-boost](https://github.com/yifanzz/claude-code-boost) | 165 | Claude Code Boost - Hook utilities for Claude Code with intelligent auto-approval | [SAFE](https://agentskillshub.top/skill/yifanzz/claude-code-boost/) |
 | [GowayLee/cchooks](https://github.com/GowayLee/cchooks) | 131 | A Python SDK for claude-code hooks | [CAUTION](https://agentskillshub.top/skill/GowayLee/cchooks/) |
-| [tzachbon/claude-model-router-hook](https://github.com/tzachbon/claude-model-router-hook) | 117 | Claude Code hooks that auto-switch model tier based on task complexity | [SAFE](https://agentskillshub.top/skill/tzachbon/claude-model-router-hook/) |
+| [tzachbon/claude-model-router-hook](https://github.com/tzachbon/claude-model-router-hook) | 118 | Claude Code hooks that auto-switch model tier based on task complexity | [SAFE](https://agentskillshub.top/skill/tzachbon/claude-model-router-hook/) |
 | [wyattjoh/claude-code-notification](https://github.com/wyattjoh/claude-code-notification) | 95 | A lightweight macOS desktop notification hook for Claude Code that displays native notifications with customizable system sounds when events occur du… | [SAFE](https://agentskillshub.top/skill/wyattjoh/claude-code-notification/) |
 | [pascalporedda/awesome-claude-code](https://github.com/pascalporedda/awesome-claude-code) | 88 | A first attempt of gathering awesome Claude Code hooks in one place, so we can all benefit. Please feel free to open an issue or a PR and add your ow… | [CAUTION](https://agentskillshub.top/skill/pascalporedda/awesome-claude-code/) |
 | [tak848/ccgate](https://github.com/tak848/ccgate) | 88 | LLM-powered PermissionRequest hook for coding agents (e.g. Claude Code) | [SAFE](https://agentskillshub.top/skill/tak848/ccgate/) |
@@ -148,14 +148,14 @@ On 2026-10-10 we installed 12 of these guard hooks, one at a time, in a throwawa
 |---|---:|---|---|
 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 26.9k | A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases | [SAFE](https://agentskillshub.top/skill/VoltAgent/awesome-claude-code-subagents/) |
 | [lst97/claude-code-sub-agents](https://github.com/lst97/claude-code-sub-agents) | 1.7k | Collection of specialized AI subagents for Claude Code for personal use (full-stack development). | [SAFE](https://agentskillshub.top/skill/lst97/claude-code-sub-agents/) |
-| [zhsama/claude-sub-agent](https://github.com/zhsama/claude-sub-agent) | 593 | AI-driven development workflow system built on Claude Code Sub-Agents. | [SAFE](https://agentskillshub.top/skill/zhsama/claude-sub-agent/) |
-| [JDArmy/Evasion-SubAgents](https://github.com/JDArmy/Evasion-SubAgents) | 338 | Claude Code 免杀 SubAgents | [SAFE](https://agentskillshub.top/skill/JDArmy/Evasion-SubAgents/) |
+| [zhsama/claude-sub-agent](https://github.com/zhsama/claude-sub-agent) | 594 | AI-driven development workflow system built on Claude Code Sub-Agents. | [SAFE](https://agentskillshub.top/skill/zhsama/claude-sub-agent/) |
+| [JDArmy/Evasion-SubAgents](https://github.com/JDArmy/Evasion-SubAgents) | 339 | Claude Code 免杀 SubAgents | [SAFE](https://agentskillshub.top/skill/JDArmy/Evasion-SubAgents/) |
 | [NicholasSpisak/claude-code-subagents](https://github.com/NicholasSpisak/claude-code-subagents) | 214 |  | [SAFE](https://agentskillshub.top/skill/NicholasSpisak/claude-code-subagents/) |
 | [tryalan-ai/awesome-claude-code-sub-agents](https://github.com/tryalan-ai/awesome-claude-code-sub-agents) | 178 | Collection of specialised Claude Code agents | [SAFE](https://agentskillshub.top/skill/tryalan-ai/awesome-claude-code-sub-agents/) |
 | [NEWBIE0413/gemini-gpt-hybrid](https://github.com/NEWBIE0413/gemini-gpt-hybrid) | 153 | Multi-model orchestration subagents for Claude Code — delegates by task scope to Gemini's 1M-token context or GPT's fast iteration, then routes every… | [SAFE](https://agentskillshub.top/skill/NEWBIE0413/gemini-gpt-hybrid/) |
 | [undeadlist/claude-code-agents](https://github.com/undeadlist/claude-code-agents) | 148 | Claude Code Agents Prompt templates for Claude Code's subagent system. Run parallel code audits, automate fix cycles, get stuff reviewed. Built for t… | [SAFE](https://agentskillshub.top/skill/undeadlist/claude-code-agents/) |
 | [alirezarezvani/claude-cto-team](https://github.com/alirezarezvani/claude-cto-team) | 124 | Your personal CTO Team for Claude Code . These Subagents will help you challenging yourself while you plan and execute. | [SAFE](https://agentskillshub.top/skill/alirezarezvani/claude-cto-team/) |
-| [mischasigtermans/laravel-altitude](https://github.com/mischasigtermans/laravel-altitude) | 124 | Claude Code agents for the TALL stack, powered by Laravel Boost. | [SAFE](https://agentskillshub.top/skill/mischasigtermans/laravel-altitude/) |
+| [mischasigtermans/laravel-altitude](https://github.com/mischasigtermans/laravel-altitude) | 124 | Altitude's hooks for Claude Code and Amp, plus the Claude Code plugin's review agents. | [SAFE](https://agentskillshub.top/skill/mischasigtermans/laravel-altitude/) |
 | [rubenzantingh/claude-code-magento-agents](https://github.com/rubenzantingh/claude-code-magento-agents) | 124 | Collection of Claude Code Subagents designed to be used for Magento (2) development. | [SAFE](https://agentskillshub.top/skill/rubenzantingh/claude-code-magento-agents/) |
 | [davila7/claude_subagents](https://github.com/davila7/claude_subagents) | 119 | Claude SubAgents | [SAFE](https://agentskillshub.top/skill/davila7/claude_subagents/) |
 | [augmnt/agents](https://github.com/augmnt/agents) | 74 | A comprehensive collection of 24+ specialized Claude Code sub-agents for enhanced software development workflows. | [SAFE](https://agentskillshub.top/skill/augmnt/agents/) |
@@ -168,37 +168,35 @@ On 2026-10-10 we installed 12 of these guard hooks, one at a time, in a throwawa
 [Open this type on the live page, sorted by stars →](https://agentskillshub.top/best/claude-code-hooks/#type-statusline)
 
 <table><tr>
-<td align="center" valign="top"><a href="https://github.com/awesomezun/claude-statusline"><img src="assets/previews/awesomezun__claude-statusline.gif" width="260" alt="awesomezun/claude-statusline"></a><br><sub><a href="https://github.com/awesomezun/claude-statusline">awesomezun/claude-statusline</a></sub></td>
 <td align="center" valign="top"><a href="https://github.com/SanderMuller/claude-statusline"><img src="assets/previews/SanderMuller__claude-statusline.jpg" width="260" alt="SanderMuller/claude-statusline"></a><br><sub><a href="https://github.com/SanderMuller/claude-statusline">SanderMuller/claude-statusline</a></sub></td>
 </tr></table>
 
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
-| [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) | 29.3k | A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress | [SAFE](https://agentskillshub.top/skill/jarrodwatts/claude-hud/) |
+| [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) | 29.4k | A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress | [SAFE](https://agentskillshub.top/skill/jarrodwatts/claude-hud/) |
 | [sirmalloc/ccstatusline](https://github.com/sirmalloc/ccstatusline) | 13.7k | 🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more. | [SAFE](https://agentskillshub.top/skill/sirmalloc/ccstatusline/) |
 | [Haleclipse/CCometixLine](https://github.com/Haleclipse/CCometixLine) | 3.6k | Claude Code statusline tool written in Rust | [SAFE](https://agentskillshub.top/skill/Haleclipse/CCometixLine/) |
 | [Owloops/claude-powerline](https://github.com/Owloops/claude-powerline) | 1.2k | Beautiful vim-style powerline for Claude Code | [SAFE](https://agentskillshub.top/skill/Owloops/claude-powerline/) |
-| [GaoSSR/best-claude-hud](https://github.com/GaoSSR/best-claude-hud) | 997 | Minimal Claude Code statusline HUD powered by Rust. | [SAFE](https://agentskillshub.top/skill/GaoSSR/best-claude-hud/) |
+| [GaoSSR/best-claude-hud](https://github.com/GaoSSR/best-claude-hud) | 998 | Minimal Claude Code statusline HUD powered by Rust. | [SAFE](https://agentskillshub.top/skill/GaoSSR/best-claude-hud/) |
 | [chongdashu/cc-statusline](https://github.com/chongdashu/cc-statusline) | 647 | Transform your Claude Code experience with a beautiful, informative statusline | [SAFE](https://agentskillshub.top/skill/chongdashu/cc-statusline/) |
 | [daniel3303/ClaudeCodeStatusLine](https://github.com/daniel3303/ClaudeCodeStatusLine) | 623 | Custom status line for Claude Code showing model, tokens, rate limits, and git info in real-time | [SAFE](https://agentskillshub.top/skill/daniel3303/ClaudeCodeStatusLine/) |
-| [uppinote20/claude-dashboard](https://github.com/uppinote20/claude-dashboard) | 594 | Comprehensive status line plugin for Claude Code with context usage, API rate limits, and cost tracking | [SAFE](https://agentskillshub.top/skill/uppinote20/claude-dashboard/) |
+| [uppinote20/claude-dashboard](https://github.com/uppinote20/claude-dashboard) | 591 | Comprehensive status line plugin for Claude Code with context usage, API rate limits, and cost tracking | [SAFE](https://agentskillshub.top/skill/uppinote20/claude-dashboard/) |
 | [Nanako0129/coralline](https://github.com/Nanako0129/coralline) | 556 | 🪸 Powerlevel10k-inspired statusline for Claude Code — paste one prompt and your AI interviews you, then installs it | [SAFE](https://agentskillshub.top/skill/Nanako0129/coralline/) |
-| [rz1989s/claude-code-statusline](https://github.com/rz1989s/claude-code-statusline) | 480 | Transform your Claude Code terminal with atomic precision statusline. Features flexible layouts, real-time cost tracking, MCP monitoring, prayer time… | [SAFE](https://agentskillshub.top/skill/rz1989s/claude-code-statusline/) |
-| [stephenleo/cship](https://github.com/stephenleo/cship) | 434 | ⚡ A beautiful, fully customizable statusline for Claude Code - Starship-style TOML config, themeable colours, Nerd Font glyphs, and tunable cost/cont… | [SAFE](https://agentskillshub.top/skill/stephenleo/cship/) |
-| [leeguooooo/claude-code-usage-bar](https://github.com/leeguooooo/claude-code-usage-bar) | 396 | Lightweight Claude Code statusLine: 5h/7d rate-limit usage, reset countdowns, model + context window, prompt-cache age — one line, 3 styles × 9 theme… | [SAFE](https://agentskillshub.top/skill/leeguooooo/claude-code-usage-bar/) |
+| [rz1989s/claude-code-statusline](https://github.com/rz1989s/claude-code-statusline) | 481 | Transform your Claude Code terminal with atomic precision statusline. Features flexible layouts, real-time cost tracking, MCP monitoring, prayer time… | [SAFE](https://agentskillshub.top/skill/rz1989s/claude-code-statusline/) |
+| [stephenleo/cship](https://github.com/stephenleo/cship) | 435 | ⚡ A beautiful, fully customizable statusline for Claude Code - Starship-style TOML config, themeable colours, Nerd Font glyphs, and tunable cost/cont… | [SAFE](https://agentskillshub.top/skill/stephenleo/cship/) |
+| [leeguooooo/claude-code-usage-bar](https://github.com/leeguooooo/claude-code-usage-bar) | 397 | Lightweight Claude Code statusLine: 5h/7d rate-limit usage, reset countdowns, model + context window, prompt-cache age — one line, 3 styles × 9 theme… | [SAFE](https://agentskillshub.top/skill/leeguooooo/claude-code-usage-bar/) |
 | [NYCU-Chung/cc-statusline](https://github.com/NYCU-Chung/cc-statusline) | 265 | A comprehensive statusline dashboard for Claude Code — session info, quota bars, agent tracker, MCP health, message history, and more. | [SAFE](https://agentskillshub.top/skill/NYCU-Chung/cc-statusline/) |
 | [Astro-Han/claude-pace](https://github.com/Astro-Han/claude-pace) | 248 | Claude Code statusline and rate limit tracker with pace-aware quota monitoring. Pure Bash + jq, single file. | [SAFE](https://agentskillshub.top/skill/Astro-Han/claude-pace/) |
-| [Wangnov/claude-code-statusline-pro](https://github.com/Wangnov/claude-code-statusline-pro) | 240 | 功能强大的 Claude Code 多行状态栏（上下文水位、Token/费用速率、Git 状态）\| High-density multi-line statusline for Anthropic Claude Code (npx ccsp@latest). | [SAFE](https://agentskillshub.top/skill/Wangnov/claude-code-statusline-pro/) |
-| [awesomezun/claude-statusline](https://github.com/awesomezun/claude-statusline) | 223 | An aesthetic statusline for Claude Code by dr-jun | [SAFE](https://agentskillshub.top/skill/awesomezun/claude-statusline/) |
-| [kcchien/claude-code-statusline](https://github.com/kcchien/claude-code-statusline) | 204 | A beautiful, information-dense status line for Claude Code — gradient progress bar, smart hiding, git status, cost tracking, and more. | [SAFE](https://agentskillshub.top/skill/kcchien/claude-code-statusline/) |
+| [Wangnov/claude-code-statusline-pro](https://github.com/Wangnov/claude-code-statusline-pro) | 241 | 功能强大的 Claude Code 多行状态栏（上下文水位、Token/费用速率、Git 状态）\| High-density multi-line statusline for Anthropic Claude Code (npx ccsp@latest). | [SAFE](https://agentskillshub.top/skill/Wangnov/claude-code-statusline-pro/) |
+| [kcchien/claude-code-statusline](https://github.com/kcchien/claude-code-statusline) | 205 | A beautiful, information-dense status line for Claude Code — gradient progress bar, smart hiding, git status, cost tracking, and more. | [SAFE](https://agentskillshub.top/skill/kcchien/claude-code-statusline/) |
 | [ilia-pluzhnikov/claude-code-statusline](https://github.com/ilia-pluzhnikov/claude-code-statusline) | 124 | A feature-rich, dependency-free Node.js statusline for Claude Code with model, task, git state, context window, rate limits, and Anthropic peak-hours… | [SAFE](https://agentskillshub.top/skill/ilia-pluzhnikov/claude-code-statusline/) |
 | [danielmackay/claude-code-statusline](https://github.com/danielmackay/claude-code-statusline) | 112 |  | [SAFE](https://agentskillshub.top/skill/danielmackay/claude-code-statusline/) |
 | [byebye-code/byebyecode](https://github.com/byebye-code/byebyecode) | 97 | 88code的Claude增强statusline，基于CCometixLine开发 | [SAFE](https://agentskillshub.top/skill/byebye-code/byebyecode/) |
 | [wolfdenpublishing/pyccsl](https://github.com/wolfdenpublishing/pyccsl) | 83 | Python Claude Code Status Line (PyCCSL, pronounced "pixel") | [CAUTION](https://agentskillshub.top/skill/wolfdenpublishing/pyccsl/) |
-| [ersinkoc/claude-statusline](https://github.com/ersinkoc/claude-statusline) | 78 |  | [SAFE](https://agentskillshub.top/skill/ersinkoc/claude-statusline/) |
+| [ersinkoc/claude-statusline](https://github.com/ersinkoc/claude-statusline) | 77 |  | [SAFE](https://agentskillshub.top/skill/ersinkoc/claude-statusline/) |
 | [xleddyl/claude-watch](https://github.com/xleddyl/claude-watch) | 71 | A minimal statusline for Claude Code | [SAFE](https://agentskillshub.top/skill/xleddyl/claude-watch/) |
 | [shanraisshan/claude-code-status-line](https://github.com/shanraisshan/claude-code-status-line) | 66 | A custom status line script for Claude Code that displays context window usage, git status, and model information. | [SAFE](https://agentskillshub.top/skill/shanraisshan/claude-code-status-line/) |
-| [videvjs/claude-statusline](https://github.com/videvjs/claude-statusline) | 63 | Custom status line for Claude Code — folder, git branch, model, context & rate limits | [SAFE](https://agentskillshub.top/skill/videvjs/claude-statusline/) |
+| [videvjs/claude-statusline](https://github.com/videvjs/claude-statusline) | 64 | Custom status line for Claude Code — folder, git branch, model, context & rate limits | [SAFE](https://agentskillshub.top/skill/videvjs/claude-statusline/) |
 | [aiedwardyi/claude-usage-monitor](https://github.com/aiedwardyi/claude-usage-monitor) | 58 | Claude Code statusline plugin for 5-hour/7-day quota, context usage, tokens, and reset countdowns in your terminal. | [SAFE](https://agentskillshub.top/skill/aiedwardyi/claude-usage-monitor/) |
 | [loadbalance-sudachi-kun/claude-code-statusline](https://github.com/loadbalance-sudachi-kun/claude-code-statusline) | 56 | Claude Code statusline with rate limit display | [SAFE](https://agentskillshub.top/skill/loadbalance-sudachi-kun/claude-code-statusline/) |
 | [vfmatzkin/claude-statusline](https://github.com/vfmatzkin/claude-statusline) | 56 |  | [SAFE](https://agentskillshub.top/skill/vfmatzkin/claude-statusline/) |
@@ -297,8 +295,8 @@ On 2026-10-10 we installed 12 of these guard hooks, one at a time, in a throwawa
 | [0xfurai/claude-code-subagents](https://github.com/0xfurai/claude-code-subagents) | 1.0k | A comprehensive collection of 100+ production-ready development subagents for Claude Code | [SAFE](https://agentskillshub.top/skill/0xfurai/claude-code-subagents/) |
 | [sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge) | 888 | oh-my-zsh for Claude Code — 16 agents, 35 commands, 32 skills, 21 safety hooks in one install. v4.0 adds an adversarial review loop: a second agent t… | [SAFE](https://agentskillshub.top/skill/sangrokjung/claude-forge/) |
 | [ruvnet/agentic-flow](https://github.com/ruvnet/agentic-flow) | 849 | Easily switch between alternative low-cost AI models in Claude Code/Agent SDK. For those comfortable using Claude agents and commands, it lets you ta… | [SAFE](https://agentskillshub.top/skill/ruvnet/agentic-flow/) |
-| [carlrannaberg/claudekit](https://github.com/carlrannaberg/claudekit) | 762 | A toolkit of custom commands, hooks, and utilities for Claude Code | [SAFE](https://agentskillshub.top/skill/carlrannaberg/claudekit/) |
-| [me2resh/apexyard](https://github.com/me2resh/apexyard) | 555 | Your AI engineering org, governed. Ship agent-built code safely to production. | [SAFE](https://agentskillshub.top/skill/me2resh/apexyard/) |
+| [carlrannaberg/claudekit](https://github.com/carlrannaberg/claudekit) | 763 | A toolkit of custom commands, hooks, and utilities for Claude Code | [SAFE](https://agentskillshub.top/skill/carlrannaberg/claudekit/) |
+| [me2resh/apexyard](https://github.com/me2resh/apexyard) | 556 | Your AI engineering org, governed. Ship agent-built code safely to production. | [SAFE](https://agentskillshub.top/skill/me2resh/apexyard/) |
 | [vanzan01/claude-code-sub-agent-collective](https://github.com/vanzan01/claude-code-sub-agent-collective) | 525 | 🧠 Context Engineering Research - Not just another agent collection, but using research and context engineering to function as a collective. Hub-and-s… | [SAFE](https://agentskillshub.top/skill/vanzan01/claude-code-sub-agent-collective/) |
 | [NYCU-Chung/my-claude-devteam](https://github.com/NYCU-Chung/my-claude-devteam) | 267 | An engineering team in a box for Claude Code — 12 specialized agents, 15 automation hooks, and the P7/P9/P10 methodology. | [SAFE](https://agentskillshub.top/skill/NYCU-Chung/my-claude-devteam/) |
 | [KimYx0207/Kim_Service](https://github.com/KimYx0207/Kim_Service) | 200 | 面向业务落地的专业 Agent、可执行 Skill、Tool 与 Hook 库。按行业和岗位选择方法，明确输入、产物与验收，可独立使用，也可由 Meta_Kim 编排。Industry AI agents and reusable skills. | [SAFE](https://agentskillshub.top/skill/KimYx0207/Kim_Service/) |
@@ -313,7 +311,7 @@ On 2026-10-10 we installed 12 of these guard hooks, one at a time, in a throwawa
 | [Toskysun/sub-agents](https://github.com/Toskysun/sub-agents) | 111 | AI Sub-Agents Collection for Claude Code - AI智能代理集合 | [SAFE](https://agentskillshub.top/skill/Toskysun/sub-agents/) |
 | [Dev-GOM/claude-code-marketplace](https://github.com/Dev-GOM/claude-code-marketplace) | 97 | Claude Code plugins & extensions - Hooks, commands, and agents for developer productivity and workflow automation | [SAFE](https://agentskillshub.top/skill/Dev-GOM/claude-code-marketplace/) |
 | [tony/claude-code-riper-5](https://github.com/tony/claude-code-riper-5) | 96 | Claude Code (Sub-agent, Custom Commands) for RIPER-5 | [SAFE](https://agentskillshub.top/skill/tony/claude-code-riper-5/) |
-| [arpitnath/claude-capsule-kit](https://github.com/arpitnath/claude-capsule-kit) | 94 | A toolkit that makes Claude Code better at engineering — session memory, dependency analysis, large file navigation, 18 specialist agents, and crew t… | [SAFE](https://agentskillshub.top/skill/arpitnath/claude-capsule-kit/) |
+| [arpitnath/claude-capsule-kit](https://github.com/arpitnath/claude-capsule-kit) | 93 | A toolkit that makes Claude Code better at engineering — session memory, dependency analysis, large file navigation, 18 specialist agents, and crew t… | [SAFE](https://agentskillshub.top/skill/arpitnath/claude-capsule-kit/) |
 | [ChanMeng666/claude-code-audio-hooks](https://github.com/ChanMeng666/claude-code-audio-hooks) | 91 | 【Every star you give feeds a hungry developer's motivation!⭐️】 🔊 echook — AI-operated audio notifications for Claude Code, Cursor IDE & Codex CLI — 3… | [SAFE](https://agentskillshub.top/skill/ChanMeng666/claude-code-audio-hooks/) |
 | [0ldh/claude-code-agents-orchestra](https://github.com/0ldh/claude-code-agents-orchestra) | 86 | Turn Claude Code into a coordinated team of 40+ specialized AI agents that work together like a world-class engineering organization. | [SAFE](https://agentskillshub.top/skill/0ldh/claude-code-agents-orchestra/) |
 | [Filip-Podstavec/claude-leverage](https://github.com/Filip-Podstavec/claude-leverage) | 69 | Make any repo AI-first - write sustainable code from the start, or refactor a legacy codebase to prepare it for agent-driven development.Building blo… | [SAFE](https://agentskillshub.top/skill/Filip-Podstavec/claude-leverage/) |
@@ -328,9 +326,9 @@ On 2026-10-10 we installed 12 of these guard hooks, one at a time, in a throwawa
 [Open this type on the live page, sorted by stars →](https://agentskillshub.top/best/claude-code-hooks/#type-tooling)
 
 <table><tr>
+<td align="center" valign="top"><a href="https://github.com/dr-jun/claude-statusline"><img src="assets/previews/dr-jun__claude-statusline.jpg" width="260" alt="dr-jun/claude-statusline"></a><br><sub><a href="https://github.com/dr-jun/claude-statusline">dr-jun/claude-statusline</a></sub></td>
 <td align="center" valign="top"><a href="https://github.com/Moviw/codex-statusline"><img src="assets/previews/Moviw__codex-statusline.gif" width="260" alt="Moviw/codex-statusline"></a><br><sub><a href="https://github.com/Moviw/codex-statusline">Moviw/codex-statusline</a></sub></td>
 <td align="center" valign="top"><a href="https://github.com/aunysillyme/lean-browser-use"><img src="assets/previews/aunysillyme__lean-browser-use.gif" width="260" alt="aunysillyme/lean-browser-use"></a><br><sub><a href="https://github.com/aunysillyme/lean-browser-use">aunysillyme/lean-browser-use</a></sub></td>
-<td align="center" valign="top"><a href="https://github.com/rootstudioyaml/sprag"><img src="assets/previews/rootstudioyaml__sprag.gif" width="260" alt="rootstudioyaml/sprag"></a><br><sub><a href="https://github.com/rootstudioyaml/sprag">rootstudioyaml/sprag</a></sub></td>
 </tr></table>
 
 | Repo | Stars | What it does | Security |
@@ -340,7 +338,8 @@ On 2026-10-10 we installed 12 of these guard hooks, one at a time, in a throwawa
 | [blader/taskmaster](https://github.com/blader/taskmaster) | 538 | Stop hook for Claude Code that keeps the agent working until all plans and user requests are 100% complete | [SAFE](https://agentskillshub.top/skill/blader/taskmaster/) |
 | [Ido-Levi/claude-code-tamagotchi](https://github.com/Ido-Levi/claude-code-tamagotchi) | 437 | Real-time behavioral enforcement for Claude Code. Monitors AI actions, detects violations, and interrupts misbehavior. Also has a cute pet. | [SAFE](https://agentskillshub.top/skill/Ido-Levi/claude-code-tamagotchi/) |
 | [tmck-code/yet-another-statusline](https://github.com/tmck-code/yet-another-statusline) | 247 | A statusline for Claude Code inspired by terminal monitor programs | [SAFE](https://agentskillshub.top/skill/tmck-code/yet-another-statusline/) |
-| [gugug168/cute-claude-hooks](https://github.com/gugug168/cute-claude-hooks) | 202 | 🌸 Claude Code 界面汉化工具 + 实用 Hooks 集合 | [SAFE](https://agentskillshub.top/skill/gugug168/cute-claude-hooks/) |
+| [dr-jun/claude-statusline](https://github.com/dr-jun/claude-statusline) | 223 | Aesthetic statusline for Claude Code & Desktop — model, effort, context, cache, and usage limits at a glance. | [SAFE](https://agentskillshub.top/skill/dr-jun/claude-statusline/) |
+| [gugug168/cute-claude-hooks](https://github.com/gugug168/cute-claude-hooks) | 203 | 🌸 Claude Code 界面汉化工具 + 实用 Hooks 集合 | [SAFE](https://agentskillshub.top/skill/gugug168/cute-claude-hooks/) |
 | [Siigari/claude-heartbeat](https://github.com/Siigari/claude-heartbeat) | 184 | Keep Claude Code alive and autonomous without -p. Heartbeat hook + inbox/outbox pattern. | [SAFE](https://agentskillshub.top/skill/Siigari/claude-heartbeat/) |
 | [leonardsellem/codex-subagents-mcp](https://github.com/leonardsellem/codex-subagents-mcp) | 160 | Claude-style sub-agents (reviewer, debugger, security) for Codex CLI via a tiny MCP server. Each call spins up a clean context in a temp workdir, inj… | [SAFE](https://agentskillshub.top/skill/leonardsellem/codex-subagents-mcp/) |
 | [martinemde/starship-claude](https://github.com/martinemde/starship-claude) | 154 | ✳ claude statusline via starship | [SAFE](https://agentskillshub.top/skill/martinemde/starship-claude/) |
@@ -359,7 +358,7 @@ On 2026-10-10 we installed 12 of these guard hooks, one at a time, in a throwawa
 | [PsChina/deepseek-as-subagent](https://github.com/PsChina/deepseek-as-subagent) | 63 | Run DeepSeek as a real sub-agent inside Claude Code / Codex CLI — with its own 7-tool agent loop, workspace-scoped file access, and bounded Bash. | [SAFE](https://agentskillshub.top/skill/PsChina/deepseek-as-subagent/) |
 | [anhannin/codex-hud](https://github.com/anhannin/codex-hud) | 55 | Claude-HUD style status line for Codex CLI: model, git, and 5h/7d usage at a glance. | [SAFE](https://agentskillshub.top/skill/anhannin/codex-hud/) |
 | [CoderMageFox/claudecode-codex-subagents](https://github.com/CoderMageFox/claudecode-codex-subagents) | 50 | A Claude Code plugin for orchestrating complex tasks by delegating to multiple parallel Codex agents, then merging and reviewing results. | [SAFE](https://agentskillshub.top/skill/CoderMageFox/claudecode-codex-subagents/) |
-| [Spobi/context-carwash](https://github.com/Spobi/context-carwash) | 47 | Context Carwash: ⟡ See your full session context size at all times ⟡ /clear with no worries about loosing context or adding to your file bloat ⟡ Spec… | [SAFE](https://agentskillshub.top/skill/Spobi/context-carwash/) |
+| [Spobi/context-carwash](https://github.com/Spobi/context-carwash) | 50 | Context Carwash: ⟡ See your full session context size at all times ⟡ /clear with no worries about loosing context or adding to your file bloat ⟡ Spec… | [SAFE](https://agentskillshub.top/skill/Spobi/context-carwash/) |
 | [Carlos-Dominguez-faber/claude-code-tune-kit](https://github.com/Carlos-Dominguez-faber/claude-code-tune-kit) | 45 | Deja de usar Claude Code como venía en la caja. Semáforo de contexto, modo conciso, 4 hooks que bloquean comandos destructivos y secretos, estilo de… | [SAFE](https://agentskillshub.top/skill/Carlos-Dominguez-faber/claude-code-tune-kit/) |
 | [JochenYang/minimax-status](https://github.com/JochenYang/minimax-status) | 33 | MiniMax token-plan 定制状态栏，显示 token-plan 使用额度、剩余次数、重置时间，支持vscode 底部状态栏显示、openclaw查询、claude code statusline | [SAFE](https://agentskillshub.top/skill/JochenYang/minimax-status/) |
 | [Evolutionairy-AI/MINDLAS](https://github.com/Evolutionairy-AI/MINDLAS) | 31 | Mindlas catches your coding agent drifting before the bad code lands. Real-time tracking and correction for context rot, unverified done claims, patc… | [SAFE](https://agentskillshub.top/skill/Evolutionairy-AI/MINDLAS/) |
@@ -395,6 +394,7 @@ On 2026-10-10 we installed 12 of these guard hooks, one at a time, in a throwawa
 | [jig21nesh/model-switcher](https://github.com/jig21nesh/model-switcher) | 5 | Per-prompt model routing and offline cost tracking for Claude Code — keep simple prompts cheap, delegate complex work to a stronger model. | [SAFE](https://agentskillshub.top/skill/jig21nesh/model-switcher/) |
 | [joshi008/agent-statusline](https://github.com/joshi008/agent-statusline) | 5 | One status line for Claude Code, Cursor CLI and Codex CLI, from one YAML file. | [CAUTION](https://agentskillshub.top/skill/joshi008/agent-statusline/) |
 | [kukushking/claude-status](https://github.com/kukushking/claude-status) | 5 | A live status line for Claude Code that shows token usage, cost, cache hits, context window pressure, and Claude.ai rate-limit usage — updated after… | [SAFE](https://agentskillshub.top/skill/kukushking/claude-status/) |
+| [sdcenter0/usage-line](https://github.com/sdcenter0/usage-line) | 5 | A Claude Code mod that adds one colored row under the prompt: context window, 5-hour and weekly plan usage, reset timers, git and session stats. | [SAFE](https://agentskillshub.top/skill/sdcenter0/usage-line/) |
 
 **Security** is the grade of the repo's README and install steps on Agent Skills Hub. *pending* means the catalog has not graded it yet.
 
@@ -410,4 +410,4 @@ Open an issue with the GitHub URL. It goes through the same review as every entr
 
 ---
 
-Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2026-12-03.
+Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2026-12-04.

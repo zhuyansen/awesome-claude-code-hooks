@@ -59,15 +59,15 @@
   "file": "aunysillyme__lean-browser-use.gif",
   "still": "aunysillyme__lean-browser-use.jpg"
  },
- "awesomezun/claude-statusline": {
-  "repo": "awesomezun/claude-statusline",
-  "url": "https://raw.githubusercontent.com/awesomezun/claude-statusline/HEAD/assets/reel.gif",
-  "alt": "Awesome Statusline — 30-second motion reel",
-  "score": 2.9,
-  "type": "image/gif",
-  "bytes": 10003705,
-  "file": "awesomezun__claude-statusline.gif",
-  "still": "awesomezun__claude-statusline.jpg"
+ "dr-jun/claude-statusline": {
+  "repo": "dr-jun/claude-statusline",
+  "url": "https://raw.githubusercontent.com/dr-jun/claude-statusline/HEAD/assets/presets/xsmall.png",
+  "alt": "xsmall: emoji style",
+  "score": 1.3,
+  "type": "image/png",
+  "bytes": 46384,
+  "file": "dr-jun__claude-statusline.jpg",
+  "still": "dr-jun__claude-statusline.jpg"
  },
  "event4u-app/agent-config": {
   "repo": "event4u-app/agent-config",
@@ -108,6 +108,16 @@
   "bytes": 1769642,
   "file": "rootstudioyaml__sprag.gif",
   "still": "rootstudioyaml__sprag.jpg"
+ },
+ "sdcenter0/usage-line": {
+  "repo": "sdcenter0/usage-line",
+  "url": "https://raw.githubusercontent.com/sdcenter0/usage-line/HEAD/screenshots/command.png",
+  "alt": "Output of a /usage-line command",
+  "score": 1.85,
+  "type": "image/png",
+  "bytes": 266514,
+  "file": "sdcenter0__usage-line.jpg",
+  "still": "sdcenter0__usage-line.jpg"
  },
  "thingineeer/claude-cat": {
   "repo": "thingineeer/claude-cat",
