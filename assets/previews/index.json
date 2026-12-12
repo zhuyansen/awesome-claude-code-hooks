@@ -79,6 +79,16 @@
   "file": "event4u-app__agent-config.gif",
   "still": "event4u-app__agent-config.jpg"
  },
+ "jcpsimmons/claude-eta-statusline": {
+  "repo": "jcpsimmons/claude-eta-statusline",
+  "url": "https://raw.githubusercontent.com/jcpsimmons/claude-eta-statusline/HEAD/docs/screenshot.png",
+  "alt": "Claude Code with the ETA progress bar in its status line",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 89107,
+  "file": "jcpsimmons__claude-eta-statusline.jpg",
+  "still": "jcpsimmons__claude-eta-statusline.jpg"
+ },
  "karlkfi/claude-bouncer": {
   "repo": "karlkfi/claude-bouncer",
   "url": "https://raw.githubusercontent.com/karlkfi/claude-bouncer/HEAD/docs/img/social-preview.png",

@@ -37,7 +37,7 @@
   {
    "repo_full_name": "disler/claude-code-hooks-mastery",
    "path": null,
-   "stars": 4001,
+   "stars": 4003,
    "description": "Master Claude Code Hooks",
    "kind": "hooks",
    "security_grade": "safe",
@@ -85,6 +85,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "johnlindquist/claude-hooks",
+   "path": null,
+   "stars": 399,
+   "description": null,
+   "kind": "hooks",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "zxdxjtu/claudecode-rule2hook",
    "path": null,
    "stars": 399,
@@ -92,16 +102,6 @@
    "kind": "hooks",
    "security_grade": "safe",
    "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "johnlindquist/claude-hooks",
-   "path": null,
-   "stars": 398,
-   "description": null,
-   "kind": "hooks",
-   "security_grade": "safe",
-   "language": "TypeScript",
    "license": "MIT"
   },
   {
@@ -137,7 +137,7 @@
   {
    "repo_full_name": "minorun365/claude-code-japanese-guard",
    "path": null,
-   "stars": 313,
+   "stars": 314,
    "description": "応答が英語になったら日本語で書き直させる Claude Code の Stop hook",
    "kind": "hooks",
    "security_grade": "safe",
@@ -388,7 +388,7 @@
    "repo_full_name": "yeisonrestrepo/code-conductor",
    "path": null,
    "stars": 22,
-   "description": "A governance layer built for Claude Code that also installs for OpenCode, Antigravity CLI and Codex CLI, with coverage that differs by harness: hooks that check an agent's commands before they run, a spec-first workflow, and project memory the next session reads.",
+   "description": "A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent's commands before they run, a spec-first workflow, and project memory the next session reads.",
    "kind": "hooks",
    "security_grade": "safe",
    "language": "JavaScript",
@@ -547,7 +547,7 @@
   {
    "repo_full_name": "VoltAgent/awesome-claude-code-subagents",
    "path": null,
-   "stars": 27167,
+   "stars": 27216,
    "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
    "kind": "subagents",
    "security_grade": "safe",
@@ -607,7 +607,7 @@
   {
    "repo_full_name": "tryalan-ai/awesome-claude-code-sub-agents",
    "path": null,
-   "stars": 178,
+   "stars": 179,
    "description": "Collection of specialised Claude Code agents",
    "kind": "subagents",
    "security_grade": "safe",
@@ -707,7 +707,7 @@
   {
    "repo_full_name": "jarrodwatts/claude-hud",
    "path": null,
-   "stars": 29373,
+   "stars": 29372,
    "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
    "kind": "statusline",
    "security_grade": "safe",
@@ -717,7 +717,7 @@
   {
    "repo_full_name": "sirmalloc/ccstatusline",
    "path": null,
-   "stars": 13773,
+   "stars": 13780,
    "description": "🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more.",
    "kind": "statusline",
    "security_grade": "safe",
@@ -727,7 +727,7 @@
   {
    "repo_full_name": "Haleclipse/CCometixLine",
    "path": null,
-   "stars": 3586,
+   "stars": 3588,
    "description": "Claude Code statusline tool written in Rust",
    "kind": "statusline",
    "security_grade": "safe",
@@ -747,7 +747,7 @@
   {
    "repo_full_name": "GaoSSR/best-claude-hud",
    "path": null,
-   "stars": 1000,
+   "stars": 1001,
    "description": "Minimal Claude Code statusline HUD powered by Rust.",
    "kind": "statusline",
    "security_grade": "safe",
@@ -767,7 +767,7 @@
   {
    "repo_full_name": "daniel3303/ClaudeCodeStatusLine",
    "path": null,
-   "stars": 624,
+   "stars": 625,
    "description": "Custom status line for Claude Code showing model, tokens, rate limits, and git info in real-time",
    "kind": "statusline",
    "security_grade": "safe",
@@ -925,20 +925,20 @@
    "license": null
   },
   {
-   "repo_full_name": "shanraisshan/claude-code-status-line",
+   "repo_full_name": "videvjs/claude-statusline",
    "path": null,
-   "stars": 66,
-   "description": "A custom status line script for Claude Code that displays context window usage, git status, and model information.",
+   "stars": 67,
+   "description": "Custom status line for Claude Code — folder, git branch, model, context & rate limits",
    "kind": "statusline",
    "security_grade": "safe",
    "language": "Shell",
    "license": null
   },
   {
-   "repo_full_name": "videvjs/claude-statusline",
+   "repo_full_name": "shanraisshan/claude-code-status-line",
    "path": null,
    "stars": 66,
-   "description": "Custom status line for Claude Code — folder, git branch, model, context & rate limits",
+   "description": "A custom status line script for Claude Code that displays context window usage, git status, and model information.",
    "kind": "statusline",
    "security_grade": "safe",
    "language": "Shell",
@@ -1737,7 +1737,7 @@
   {
    "repo_full_name": "WorldFlowAI/everything-claude-code",
    "path": null,
-   "stars": 7405,
+   "stars": 7440,
    "description": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
    "kind": "collection",
    "security_grade": "safe",
@@ -1757,7 +1757,7 @@
   {
    "repo_full_name": "0xSteph/pentest-ai-agents",
    "path": null,
-   "stars": 2540,
+   "stars": 2542,
    "description": "Turn Claude Code into your offensive security research assistant. Specialized AI subagents for authorized penetration testing plan engagements, analyze recon, research exploits, build detections, audit STIGs, and write reports.",
    "kind": "collection",
    "security_grade": "safe",
@@ -1767,7 +1767,7 @@
   {
    "repo_full_name": "0xfurai/claude-code-subagents",
    "path": null,
-   "stars": 1034,
+   "stars": 1035,
    "description": "A comprehensive collection of 100+ production-ready development subagents for Claude Code",
    "kind": "collection",
    "security_grade": "safe",
@@ -1777,7 +1777,7 @@
   {
    "repo_full_name": "sangrokjung/claude-forge",
    "path": null,
-   "stars": 897,
+   "stars": 898,
    "description": "oh-my-zsh for Claude Code — 16 agents, 35 commands, 32 skills, 21 safety hooks in one install. v4.0 adds an adversarial review loop: a second agent that never sees the first one's reasoning. MIT.",
    "kind": "collection",
    "security_grade": "safe",
@@ -1787,7 +1787,7 @@
   {
    "repo_full_name": "ruvnet/agentic-flow",
    "path": null,
-   "stars": 851,
+   "stars": 852,
    "description": "Easily switch between alternative low-cost AI models in Claude Code/Agent SDK. For those comfortable using Claude agents and commands, it lets you take what you've created and deploy fully hosted agents for real business purposes. Use Claude Code to get the agent working, then deploy it in your favorite cloud.",
    "kind": "collection",
    "security_grade": "safe",
@@ -2037,7 +2037,7 @@
   {
    "repo_full_name": "tintinweb/pi-subagents",
    "path": null,
-   "stars": 1543,
+   "stars": 1545,
    "description": "Claude Code like Sub-Agents & Workflow Orchestration for Pi — parallel execution, live widget, fleet view, custom agent types, mid-run steering, claude compatible dynamic workflows and more ...",
    "kind": "tooling",
    "security_grade": "safe",
@@ -2087,7 +2087,7 @@
   {
    "repo_full_name": "dr-jun/claude-statusline",
    "path": null,
-   "stars": 224,
+   "stars": 225,
    "description": "Aesthetic statusline for Claude Code & Desktop — model, effort, context, cache, and usage limits at a glance.",
    "kind": "tooling",
    "security_grade": "safe",
@@ -2097,7 +2097,7 @@
   {
    "repo_full_name": "gugug168/cute-claude-hooks",
    "path": null,
-   "stars": 204,
+   "stars": 205,
    "description": "🌸 Claude Code 界面汉化工具 + 实用 Hooks 集合",
    "kind": "tooling",
    "security_grade": "safe",
@@ -2257,7 +2257,7 @@
   {
    "repo_full_name": "Spobi/context-carwash",
    "path": null,
-   "stars": 72,
+   "stars": 73,
    "description": "Context Carwash:  ⟡ See your full session context size at all times ⟡ /clear with no worries about loosing context or adding to your file bloat ⟡ Specify the exact context you want saved for the next session ⟡ See how long before your cache expires",
    "kind": "tooling",
    "security_grade": "safe",
@@ -2612,6 +2612,16 @@
    "kind": "tooling",
    "security_grade": "safe",
    "language": "Shell",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "jcpsimmons/claude-eta-statusline",
+   "path": null,
+   "stars": 5,
+   "description": "Live ETA progress bar for long Claude Code tasks, in the status line",
+   "kind": "tooling",
+   "security_grade": "safe",
+   "language": "Python",
    "license": "MIT"
   },
   {
