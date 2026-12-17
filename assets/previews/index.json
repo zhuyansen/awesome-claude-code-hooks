@@ -99,6 +99,16 @@
   "file": "karlkfi__claude-bouncer.jpg",
   "still": "karlkfi__claude-bouncer.jpg"
  },
+ "linnykoleh/claude-code-statusline": {
+  "repo": "linnykoleh/claude-code-statusline",
+  "url": "https://raw.githubusercontent.com/linnykoleh/claude-code-statusline/HEAD/demo/statusline.gif",
+  "alt": "The status line in a terminal, animated: a prompt is sent and three agents start",
+  "score": 2.8,
+  "type": "image/gif",
+  "bytes": 1017931,
+  "file": "linnykoleh__claude-code-statusline.gif",
+  "still": "linnykoleh__claude-code-statusline.jpg"
+ },
  "me2resh/apexyard": {
   "repo": "me2resh/apexyard",
   "url": "https://github.com/AbdElrahmaN31.png?size=100",

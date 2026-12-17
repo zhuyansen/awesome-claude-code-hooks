@@ -13,6 +13,7 @@ authors and stay under the license of the project they come from. To have one re
 | `Isllanrx__status_cli.jpg` | [Isllanrx/status_cli](https://github.com/Isllanrx/status_cli) | MIT | [source](https://raw.githubusercontent.com/Isllanrx/status_cli/HEAD/assets/cli.png) |
 | `jcpsimmons__claude-eta-statusline.jpg` | [jcpsimmons/claude-eta-statusline](https://github.com/jcpsimmons/claude-eta-statusline) | MIT | [source](https://raw.githubusercontent.com/jcpsimmons/claude-eta-statusline/HEAD/docs/screenshot.png) |
 | `karlkfi__claude-bouncer.jpg` | [karlkfi/claude-bouncer](https://github.com/karlkfi/claude-bouncer) | MIT | [source](https://raw.githubusercontent.com/karlkfi/claude-bouncer/HEAD/docs/img/social-preview.png) |
+| `linnykoleh__claude-code-statusline.gif` | [linnykoleh/claude-code-statusline](https://github.com/linnykoleh/claude-code-statusline) | MIT | [source](https://raw.githubusercontent.com/linnykoleh/claude-code-statusline/HEAD/demo/statusline.gif) |
 | `me2resh__apexyard.jpg` | [me2resh/apexyard](https://github.com/me2resh/apexyard) | MIT | [source](https://github.com/AbdElrahmaN31.png?size=100) |
 | `Moviw__codex-statusline.gif` | [Moviw/codex-statusline](https://github.com/Moviw/codex-statusline) | MIT | [source](https://raw.githubusercontent.com/Moviw/codex-statusline/HEAD/docs/demo.gif) |
 | `rootstudioyaml__sprag.gif` | [rootstudioyaml/sprag](https://github.com/rootstudioyaml/sprag) | Apache-2.0 | [source](https://raw.githubusercontent.com/rootstudioyaml/sprag/main/docs/sprag-compare-en.gif) |
