@@ -20,4 +20,5 @@ authors and stay under the license of the project they come from. To have one re
 | `SanderMuller__claude-statusline.jpg` | [SanderMuller/claude-statusline](https://github.com/SanderMuller/claude-statusline) | MIT | [source](https://raw.githubusercontent.com/SanderMuller/claude-statusline/HEAD/screenshot.png) |
 | `sdcenter0__usage-line.jpg` | [sdcenter0/usage-line](https://github.com/sdcenter0/usage-line) | MIT | [source](https://raw.githubusercontent.com/sdcenter0/usage-line/HEAD/screenshots/command.png) |
 | `Spobi__context-carwash.gif` | [Spobi/context-carwash](https://github.com/Spobi/context-carwash) | MIT | [source](https://raw.githubusercontent.com/Spobi/context-carwash/HEAD/docs/demo.gif) |
+| `stepanowon__zcar-statusline.gif` | [stepanowon/zcar-statusline](https://github.com/stepanowon/zcar-statusline) | MIT | [source](https://raw.githubusercontent.com/stepanowon/zcar-statusline/HEAD/images/scanner.gif) |
 | `thingineeer__claude-cat.gif` | [thingineeer/claude-cat](https://github.com/thingineeer/claude-cat) | MIT | [source](https://raw.githubusercontent.com/thingineeer/claude-cat/HEAD/assets/screenshots/configure-wizard.gif) |

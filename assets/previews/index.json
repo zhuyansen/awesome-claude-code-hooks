@@ -139,6 +139,16 @@
   "file": "sdcenter0__usage-line.jpg",
   "still": "sdcenter0__usage-line.jpg"
  },
+ "stepanowon/zcar-statusline": {
+  "repo": "stepanowon/zcar-statusline",
+  "url": "https://raw.githubusercontent.com/stepanowon/zcar-statusline/HEAD/images/scanner.gif",
+  "alt": "스캐너의 붉은 불빛이 좌우로 움직이다가 토큰이 늘면 빨라지고, 작업이 끝나면 꺼지는 애니메이션",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 220853,
+  "file": "stepanowon__zcar-statusline.gif",
+  "still": "stepanowon__zcar-statusline.jpg"
+ },
  "thingineeer/claude-cat": {
   "repo": "thingineeer/claude-cat",
   "url": "https://raw.githubusercontent.com/thingineeer/claude-cat/HEAD/assets/screenshots/configure-wizard.gif",
