@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-开源的 **Claude Code hooks、subagents 和 statusline**:Hook 守卫与格式化、专家 Agent 合集、用量与上下文状态栏,以及管理它们的工具。共 268 个仓库,每个都由 [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
+开源的 **Claude Code hooks、subagents 和 statusline**:Hook 守卫与格式化、专家 Agent 合集、用量与上下文状态栏,以及管理它们的工具。共 269 个仓库,每个都由 [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
 
 带类型筛选的在线页面:**[https://agentskillshub.top/best/claude-code-hooks/](https://agentskillshub.top/best/claude-code-hooks/)** · 每 8 小时刷新
 
@@ -28,7 +28,7 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><b>🪝 Hooks 钩子</b><br><sub>51 个仓库</sub><br><br><a href="https://github.com/karlkfi/claude-bouncer"><img src="assets/previews/karlkfi__claude-bouncer.jpg" width="260" alt="karlkfi/claude-bouncer"></a><br><sub>在工具调用、提问、结束等事件上运行的脚本:守卫、格式化、通知。</sub><br><a href="#type-hooks"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🪝 Hooks 钩子</b><br><sub>52 个仓库</sub><br><br><a href="https://github.com/itailiors/donewell"><img src="assets/previews/itailiors__donewell.gif" width="260" alt="itailiors/donewell"></a><br><sub>在工具调用、提问、结束等事件上运行的脚本:守卫、格式化、通知。</sub><br><a href="#type-hooks"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🤖 Subagents 子代理</b><br><sub>16 个仓库</sub><br><br><sub>带独立提示词和工具的专家 Agent,以及编排方式。</sub><br><a href="#type-subagents"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>📊 Statusline 状态栏</b><br><sub>104 个仓库</sub><br><br><a href="https://github.com/thingineeer/claude-cat"><img src="assets/previews/thingineeer__claude-cat.gif" width="260" alt="thingineeer/claude-cat"></a><br><sub>状态栏显示的内容:用量、花费、上下文、git、模型。</sub><br><a href="#type-statusline"><b>查看列表 →</b></a></td>
 </tr>
@@ -41,7 +41,7 @@
 ## 目录
 
 - [🧪 端到端实测](#tested)
-- [🪝 Hooks 钩子](#type-hooks) (51)
+- [🪝 Hooks 钩子](#type-hooks) (52)
 - [🤖 Subagents 子代理](#type-subagents) (16)
 - [📊 Statusline 状态栏](#type-statusline) (104)
 - [📚 合集](#type-collection) (32)
@@ -85,6 +85,10 @@
 
 [在在线页面打开这一类,按星数排序 →](https://agentskillshub.top/best/claude-code-hooks/#type-hooks)
 
+<table><tr>
+<td align="center" valign="top"><a href="https://github.com/karlkfi/claude-bouncer"><img src="assets/previews/karlkfi__claude-bouncer.jpg" width="260" alt="karlkfi/claude-bouncer"></a><br><sub><a href="https://github.com/karlkfi/claude-bouncer">karlkfi/claude-bouncer</a></sub></td>
+</tr></table>
+
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
 | [disler/claude-code-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery) | 4.0k | 掌握 Claude Code Hooks | [SAFE](https://agentskillshub.top/skill/disler/claude-code-hooks-mastery/) |
@@ -92,12 +96,12 @@
 | [karanb192/claude-code-hooks](https://github.com/karanb192/claude-code-hooks) | 606 | Claude Code hooks 与可安装插件市场：安全、成本、可观测性与生产力。 | [SAFE](https://agentskillshub.top/skill/karanb192/claude-code-hooks/) |
 | [shanraisshan/claude-code-hooks](https://github.com/shanraisshan/claude-code-hooks) | 581 | Claude Code hooks——为每个 hook 添加语音 | [SAFE](https://agentskillshub.top/skill/shanraisshan/claude-code-hooks/) |
 | [IyadhKhalfallah/clauditor](https://github.com/IyadhKhalfallah/clauditor) | 429 | 防止 Claude Code 在20分钟内耗尽配额，自动轮换过大​​会话并保留上下文。 | [SAFE](https://agentskillshub.top/skill/IyadhKhalfallah/clauditor/) |
-| [nesaminua/claude-code-lsp-enforcement-kit](https://github.com/nesaminua/claude-code-lsp-enforcement-kit) | 411 | Hooks 强制 Claude Code 使用 LSP 而非 Grep 导航代码，节省约80% token | [SAFE](https://agentskillshub.top/skill/nesaminua/claude-code-lsp-enforcement-kit/) |
+| [nesaminua/claude-code-lsp-enforcement-kit](https://github.com/nesaminua/claude-code-lsp-enforcement-kit) | 415 | Hooks 强制 Claude Code 使用 LSP 而非 Grep 导航代码，节省约80% token | [SAFE](https://agentskillshub.top/skill/nesaminua/claude-code-lsp-enforcement-kit/) |
 | [johnlindquist/claude-hooks](https://github.com/johnlindquist/claude-hooks) | 400 | 基于 TypeScript 的 Claude Code hook 系统，支持类型安全和自动补全 | [SAFE](https://agentskillshub.top/skill/johnlindquist/claude-hooks/) |
 | [zxdxjtu/claudecode-rule2hook](https://github.com/zxdxjtu/claudecode-rule2hook) | 399 | 将自然语言项目规则转为 Claude Code 自动化 hooks，用于格式化、测试和验证等 | [SAFE](https://agentskillshub.top/skill/zxdxjtu/claudecode-rule2hook/) |
 | [alexfazio/plankton](https://github.com/alexfazio/plankton) | 379 | Claude Code 写入时质量检查：每次编辑自动格式化和检查，由专用 Claude 实例智能修复剩余问题 | [SAFE](https://agentskillshub.top/skill/alexfazio/plankton/) |
 | [win4r/claude-code-hooks](https://github.com/win4r/claude-code-hooks) | 333 | Claude Code Stop Hook：任务完成后写入 JSON、发送聊天软件通知并生成 pending-wake 文件供 AGI 读取 | [SAFE](https://agentskillshub.top/skill/win4r/claude-code-hooks/) |
-| [minorun365/claude-code-japanese-guard](https://github.com/minorun365/claude-code-japanese-guard) | 320 | Claude Code 的响应切换为英语时，要求其用日语重写的 Stop hook | [SAFE](https://agentskillshub.top/skill/minorun365/claude-code-japanese-guard/) |
+| [minorun365/claude-code-japanese-guard](https://github.com/minorun365/claude-code-japanese-guard) | 319 | Claude Code 的响应切换为英语时，要求其用日语重写的 Stop hook | [SAFE](https://agentskillshub.top/skill/minorun365/claude-code-japanese-guard/) |
 | [bobek-balinek/claude-lamp](https://github.com/bobek-balinek/claude-lamp) | 298 | Claude hooks 与 Moonside 灯具集成 | [SAFE](https://agentskillshub.top/skill/bobek-balinek/claude-lamp/) |
 | [lasso-security/claude-hooks](https://github.com/lasso-security/claude-hooks) | 273 | Lasso 为 Claude Code 提供安全集成，包括提示注入防护 | [CAUTION](https://agentskillshub.top/skill/lasso-security/claude-hooks/) |
 | [cso1z/claude-ip-guard](https://github.com/cso1z/claude-ip-guard) | 257 | Claude Code hook 插件：基于 IP 的访问控制、IP 检测和地理位置拦截 | [SAFE](https://agentskillshub.top/skill/cso1z/claude-ip-guard/) |
@@ -129,6 +133,7 @@
 | [shuntaka9576/blocc](https://github.com/shuntaka9576/blocc) | 13 | 执行多个命令，失败时通过 stderr 返回 exit 2 阻止 Claude Code Hooks 🛡️ | [SAFE](https://agentskillshub.top/skill/shuntaka9576/blocc/) |
 | [renefichtmueller/claude-code-hardened](https://github.com/renefichtmueller/claude-code-hardened) | 11 | 防止 AI 将机密推送到 GitHub。为 Claude Code 提供安全 hooks、规则和实时验证器。5 个 hooks、6 条规则、1 个安装脚本、零… | [SAFE](https://agentskillshub.top/skill/renefichtmueller/claude-code-hardened/) |
 | [eliColussi/obsidian-ai-vault-kit](https://github.com/eliColussi/obsidian-ai-vault-kit) | 9 | 将任意文件夹变成可自动记录的 Obsidian vault。Claude Code hooks 自动将每个提示、回答和文件编辑记录到 Daily note。一… | [SAFE](https://agentskillshub.top/skill/eliColussi/obsidian-ai-vault-kit/) |
+| [itailiors/donewell](https://github.com/itailiors/donewell) | 9 | 一个经检查才声明完成的 Claude Code 配置：编辑前简述，完成前提供证明，长会话支持交接。 | [SAFE](https://agentskillshub.top/skill/itailiors/donewell/) |
 | [shaominngqing/bark-claude-code-hook](https://github.com/shaominngqing/bark-claude-code-hook) | 9 | Claude Code 风险评估：7层流程、原生通知、菜单栏面板。一行安装。 | [SAFE](https://agentskillshub.top/skill/shaominngqing/bark-claude-code-hook/) |
 | [dxrayhq/claude-session-labels](https://github.com/dxrayhq/claude-session-labels) | 8 | 自动为 Claude Code 会话添加标签。状态栏显示项目、任务和上下文用量，并为每个会话使用不同颜色。 | [SAFE](https://agentskillshub.top/skill/dxrayhq/claude-session-labels/) |
 | [jordyvanvorselen/pi-claude-hooks](https://github.com/jordyvanvorselen/pi-claude-hooks) | 8 | 将 Claude Code hooks 的行为完整复刻到 Pi agent harness | [SAFE](https://agentskillshub.top/skill/jordyvanvorselen/pi-claude-hooks/) |
@@ -198,7 +203,7 @@
 | [wolfdenpublishing/pyccsl](https://github.com/wolfdenpublishing/pyccsl) | 84 | Python Claude Code 状态行（PyCCSL，读作“pixel”） | [CAUTION](https://agentskillshub.top/skill/wolfdenpublishing/pyccsl/) |
 | [ersinkoc/claude-statusline](https://github.com/ersinkoc/claude-statusline) | 77 | Claude Statusline：为 Claude Code 提供会话实时跟踪、成本统计、多模型、Git 和系统信息。 | [SAFE](https://agentskillshub.top/skill/ersinkoc/claude-statusline/) |
 | [xleddyl/claude-watch](https://github.com/xleddyl/claude-watch) | 71 | Claude Code 极简状态栏 | [SAFE](https://agentskillshub.top/skill/xleddyl/claude-watch/) |
-| [videvjs/claude-statusline](https://github.com/videvjs/claude-statusline) | 67 | Claude Code 自定义状态栏—文件夹、Git 分支、模型、上下文和速率限制 | [SAFE](https://agentskillshub.top/skill/videvjs/claude-statusline/) |
+| [videvjs/claude-statusline](https://github.com/videvjs/claude-statusline) | 66 | Claude Code 自定义状态栏—文件夹、Git 分支、模型、上下文和速率限制 | [SAFE](https://agentskillshub.top/skill/videvjs/claude-statusline/) |
 | [shanraisshan/claude-code-status-line](https://github.com/shanraisshan/claude-code-status-line) | 65 | Claude Code 自定义状态栏脚本，显示上下文窗口使用情况、Git 状态和模型信息。 | [SAFE](https://agentskillshub.top/skill/shanraisshan/claude-code-status-line/) |
 | [aiedwardyi/claude-usage-monitor](https://github.com/aiedwardyi/claude-usage-monitor) | 59 | Claude Code 终端状态栏插件，显示 5 小时/7 天配额、上下文使用量、token 数和重置倒计时。 | [SAFE](https://agentskillshub.top/skill/aiedwardyi/claude-usage-monitor/) |
 | [vfmatzkin/claude-statusline](https://github.com/vfmatzkin/claude-statusline) | 57 | 将 Claude Code 的 statusline JSON 格式化为状态栏，显示模型、Git 分支、上下文占用、限额和会话成本等信息。 | [SAFE](https://agentskillshub.top/skill/vfmatzkin/claude-statusline/) |
@@ -225,8 +230,8 @@
 | [kangraemin/claude-status-bar](https://github.com/kangraemin/claude-status-bar) | 23 | Claude Code 状态栏脚本 | [SAFE](https://agentskillshub.top/skill/kangraemin/claude-status-bar/) |
 | [Nadav-Fux/claude-2x-statusline](https://github.com/Nadav-Fux/claude-2x-statusline) | 22 | Claude Code 的极简以色列时区状态栏，查看 2X 用量翻倍促销是否进行中 | [SAFE](https://agentskillshub.top/skill/Nadav-Fux/claude-2x-statusline/) |
 | [TylerGallenbeck/claude-code-limit-tracker](https://github.com/TylerGallenbeck/claude-code-limit-tracker) | 22 | Claude Code 用量追踪：在状态栏实时显示各模型配额使用量和准确订阅限额 | [SAFE](https://agentskillshub.top/skill/TylerGallenbeck/claude-code-limit-tracker/) |
-| [FahimFBA/claudecode-statusline](https://github.com/FahimFBA/claudecode-statusline) | 19 | 简洁实用的 Claude Code 状态栏 | [SAFE](https://agentskillshub.top/skill/FahimFBA/claudecode-statusline/) |
 | [jacob-bd/claude-code-statusline](https://github.com/jacob-bd/claude-code-statusline) | 19 | Claude Code 的自定义状态栏，准确追踪费用并警告上下文用量 | [CAUTION](https://agentskillshub.top/skill/jacob-bd/claude-code-statusline/) |
+| [FahimFBA/claudecode-statusline](https://github.com/FahimFBA/claudecode-statusline) | 18 | 简洁实用的 Claude Code 状态栏 | [SAFE](https://agentskillshub.top/skill/FahimFBA/claudecode-statusline/) |
 | [dsebastien/claude-epic-status-line](https://github.com/dsebastien/claude-epic-status-line) | 18 | Claude Code 状态栏：颜色、速率限制、Git 信息、会话费用、工作树检测和自动压缩警告 | [SAFE](https://agentskillshub.top/skill/dsebastien/claude-epic-status-line/) |
 | [egerev/claude-status-line](https://github.com/egerev/claude-status-line) | 18 | Claude Code 状态栏：上下文、缓存、速率限制和提示词估算 | [SAFE](https://agentskillshub.top/skill/egerev/claude-status-line/) |
 | [blushdas/claude-code-statusline](https://github.com/blushdas/claude-code-statusline) | 17 | Claude Code 实时状态栏，追踪费用并记录到 Obsidian | [SAFE](https://agentskillshub.top/skill/blushdas/claude-code-statusline/) |
@@ -298,7 +303,7 @@
 | [parcadei/Continuous-Claude-v3](https://github.com/parcadei/Continuous-Claude-v3) | 4.0k | Claude Code 的上下文管理。Hooks 通过 ledgers 和 handoffs 维护状态。MCP 执行不污染上下文。用隔离的上下文窗口编排 ag… | [SAFE](https://agentskillshub.top/skill/parcadei/Continuous-Claude-v3/) |
 | [0xSteph/pentest-ai-agents](https://github.com/0xSteph/pentest-ai-agents) | 2.6k | 将 Claude Code 用作进攻性安全研究助手：AI 子代理可规划授权渗透测试、分析侦察、研究漏洞利用、构建检测、审计 STIG 并撰写报告。 | [SAFE](https://agentskillshub.top/skill/0xSteph/pentest-ai-agents/) |
 | [0xfurai/claude-code-subagents](https://github.com/0xfurai/claude-code-subagents) | 1.0k | Claude Code 的 100+ 个可用于生产的开发子代理集合 | [SAFE](https://agentskillshub.top/skill/0xfurai/claude-code-subagents/) |
-| [sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge) | 906 | Claude Code 的 oh-my-zsh：16agent、35命令、32skill、21安全钩子。v4.0：审查循环，二次agent不看首个推理。MIT。 | [SAFE](https://agentskillshub.top/skill/sangrokjung/claude-forge/) |
+| [sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge) | 907 | Claude Code 的 oh-my-zsh：16agent、35命令、32skill、21安全钩子。v4.0：审查循环，二次agent不看首个推理。MIT。 | [SAFE](https://agentskillshub.top/skill/sangrokjung/claude-forge/) |
 | [ruvnet/agentic-flow](https://github.com/ruvnet/agentic-flow) | 853 | 在 Claude Code/Agent SDK 中切换低成本 AI 模型，开发并部署托管 agent 到云端用于业务。 | [SAFE](https://agentskillshub.top/skill/ruvnet/agentic-flow/) |
 | [carlrannaberg/claudekit](https://github.com/carlrannaberg/claudekit) | 771 | Claude Code 的自定义命令、钩子和工具集 | [SAFE](https://agentskillshub.top/skill/carlrannaberg/claudekit/) |
 | [me2resh/apexyard](https://github.com/me2resh/apexyard) | 558 | 受治理的 AI 工程组织，安全地将智能体编写的代码交付到生产环境。 | [SAFE](https://agentskillshub.top/skill/me2resh/apexyard/) |
@@ -312,8 +317,8 @@
 | [Bande-a-Bonnot/Boucle-framework](https://github.com/Bande-a-Bonnot/Boucle-framework) | 127 | 具备结构化记忆、安全钩子和循环管理的自主 agent 框架。由运行于其上的 agent 构建。 | [SAFE](https://agentskillshub.top/skill/Bande-a-Bonnot/Boucle-framework/) |
 | [Aedelon/claude-code-blueprint](https://github.com/Aedelon/claude-code-blueprint) | 125 | 生产级 Claude Code 配置：skills、agents、hooks、rules 和 permissions 协同工作。 | [SAFE](https://agentskillshub.top/skill/Aedelon/claude-code-blueprint/) |
 | [solanabr/ai-kit](https://github.com/solanabr/ai-kit) | 115 | 面向 Solana 专家开发者的 Claude Code / Codex / AI 配置，涵盖 Web、Anchor、Pinnochio、Unity、Mobi… | [SAFE](https://agentskillshub.top/skill/solanabr/ai-kit/) |
+| [rshah515/claude-code-subagents](https://github.com/rshah515/claude-code-subagents) | 114 | Claude Code 的 133+ 个专用 AI 子 agent，覆盖整个软件开发生命周期 | [SAFE](https://agentskillshub.top/skill/rshah515/claude-code-subagents/) |
 | [tmcfarlane/team-avatar](https://github.com/tmcfarlane/team-avatar) | 114 | Team Avatar: a universal agent orchestrator for Claude Code, Codex, and Cursor. Nine Avatar characters, 58 engineering skills. pstack with Avatar cha… | [SAFE](https://agentskillshub.top/skill/tmcfarlane/team-avatar/) |
-| [rshah515/claude-code-subagents](https://github.com/rshah515/claude-code-subagents) | 113 | Claude Code 的 133+ 个专用 AI 子 agent，覆盖整个软件开发生命周期 | [SAFE](https://agentskillshub.top/skill/rshah515/claude-code-subagents/) |
 | [Toskysun/sub-agents](https://github.com/Toskysun/sub-agents) | 111 | Claude Code 的智能代理集合 | [SAFE](https://agentskillshub.top/skill/Toskysun/sub-agents/) |
 | [Dev-GOM/claude-code-marketplace](https://github.com/Dev-GOM/claude-code-marketplace) | 97 | Claude Code 插件和扩展：用于开发者效率与工作流自动化的 Hooks、commands 和 agents | [SAFE](https://agentskillshub.top/skill/Dev-GOM/claude-code-marketplace/) |
 | [tony/claude-code-riper-5](https://github.com/tony/claude-code-riper-5) | 96 | 用于 RIPER-5 的 Claude Code（子代理、自定义命令） | [SAFE](https://agentskillshub.top/skill/tony/claude-code-riper-5/) |
@@ -346,7 +351,7 @@
 | [tmck-code/yet-another-statusline](https://github.com/tmck-code/yet-another-statusline) | 248 | 受终端监控程序启发的 Claude Code 状态栏 | [SAFE](https://agentskillshub.top/skill/tmck-code/yet-another-statusline/) |
 | [dr-jun/claude-statusline](https://github.com/dr-jun/claude-statusline) | 227 | dr-jun 开发的 Claude Code 美观状态栏 | [SAFE](https://agentskillshub.top/skill/dr-jun/claude-statusline/) |
 | [gugug168/cute-claude-hooks](https://github.com/gugug168/cute-claude-hooks) | 205 | Claude Code 界面汉化工具与 Hooks 集合 | [SAFE](https://agentskillshub.top/skill/gugug168/cute-claude-hooks/) |
-| [Siigari/claude-heartbeat](https://github.com/Siigari/claude-heartbeat) | 184 | 让 Claude Code 无需 -p 持续运行并自主工作。心跳 hook + 收件箱/发件箱模式。 | [SAFE](https://agentskillshub.top/skill/Siigari/claude-heartbeat/) |
+| [Siigari/claude-heartbeat](https://github.com/Siigari/claude-heartbeat) | 183 | 让 Claude Code 无需 -p 持续运行并自主工作。心跳 hook + 收件箱/发件箱模式。 | [SAFE](https://agentskillshub.top/skill/Siigari/claude-heartbeat/) |
 | [leonardsellem/codex-subagents-mcp](https://github.com/leonardsellem/codex-subagents-mcp) | 160 | 通过轻量 MCP server 为 Codex CLI 提供 reviewer、debugger、security 子代理，隔离上下文并注入 persona… | [SAFE](https://agentskillshub.top/skill/leonardsellem/codex-subagents-mcp/) |
 | [martinemde/starship-claude](https://github.com/martinemde/starship-claude) | 155 | 通过 starship 显示 Claude 状态栏 | [SAFE](https://agentskillshub.top/skill/martinemde/starship-claude/) |
 | [qkal/Canny](https://github.com/qkal/Canny) | 137 | 阻止 AI coding agents 在无证据时声称完成工作。确定性 hooks 判定，TypeSafe 的 Jev 提供建议。追加式账本，零运行时依赖。 | [SAFE](https://agentskillshub.top/skill/qkal/Canny/) |
@@ -357,10 +362,10 @@
 | [shinpr/sub-agents-mcp](https://github.com/shinpr/sub-agents-mcp) | 104 | 用 Markdown 为任何兼容 MCP 的工具定义特定任务的 AI 子代理。 | [SAFE](https://agentskillshub.top/skill/shinpr/sub-agents-mcp/) |
 | [KimYx0207/HookPrompt](https://github.com/KimYx0207/HookPrompt) | 103 | Claude Code 自动提示词优化 Hook，含 5 个任务元提示词 | [SAFE](https://agentskillshub.top/skill/KimYx0207/HookPrompt/) |
 | [abhisekjha/pith](https://github.com/abhisekjha/pith) | 98 | Pith 是用于延长 Claude Code 会话的 hook | [SAFE](https://agentskillshub.top/skill/abhisekjha/pith/) |
-| [Rylaa/fable5.2-opus5.5-orchestrator](https://github.com/Rylaa/fable5.2-opus5.5-orchestrator) | 87 | Claude Code 多 agent 编排插件：分层路由（Sonnet 5 执行）、Requirements Ledger、guard hooks、自动回收 | [SAFE](https://agentskillshub.top/skill/Rylaa/fable5.2-opus5.5-orchestrator/) |
+| [Rylaa/fable5.2-opus5.5-orchestrator](https://github.com/Rylaa/fable5.2-opus5.5-orchestrator) | 88 | Claude Code 多 agent 编排插件：分层路由（Sonnet 5 执行）、Requirements Ledger、guard hooks、自动回收 | [SAFE](https://agentskillshub.top/skill/Rylaa/fable5.2-opus5.5-orchestrator/) |
 | [sathish316/pied-piper](https://github.com/sathish316/pied-piper) | 82 | Pied Piper 是一组 AI SubAgents，可自主或半自主处理复杂编码任务，支持端到端跟踪和人工审批，运行于 Claude Code、Docker… | [SAFE](https://agentskillshub.top/skill/sathish316/pied-piper/) |
 | [sorosora/arcade-statusline](https://github.com/sorosora/arcade-statusline) | 81 | Claude Code 街机主题状态栏：Pac-Man 风格追逐游戏与 Pikmin Bloom 风格花径 | [SAFE](https://agentskillshub.top/skill/sorosora/arcade-statusline/) |
-| [Spobi/context-carwash](https://github.com/Spobi/context-carwash) | 75 | Context Carwash：完整会话上下文大小可见；重新开始，不丢失细节且无文件夹杂物 | [SAFE](https://agentskillshub.top/skill/Spobi/context-carwash/) |
+| [Spobi/context-carwash](https://github.com/Spobi/context-carwash) | 76 | Context Carwash：完整会话上下文大小可见；重新开始，不丢失细节且无文件夹杂物 | [SAFE](https://agentskillshub.top/skill/Spobi/context-carwash/) |
 | [webdevtodayjason/claude-hooks](https://github.com/webdevtodayjason/claude-hooks) | 75 | 通过 CLI 管理 Claude Code Hooks。 | [SAFE](https://agentskillshub.top/skill/webdevtodayjason/claude-hooks/) |
 | [PsChina/deepseek-as-subagent](https://github.com/PsChina/deepseek-as-subagent) | 64 | 在 Claude Code / Codex CLI 中运行 DeepSeek 子 agent，拥有独立的 7 工具循环、工作区文件访问和受限 Bash。 | [SAFE](https://agentskillshub.top/skill/PsChina/deepseek-as-subagent/) |
 | [anhannin/codex-hud](https://github.com/anhannin/codex-hud) | 55 | Codex CLI 的 Claude-HUD 风格状态栏：一览模型、git 及 5h/7d 使用量。 | [SAFE](https://agentskillshub.top/skill/anhannin/codex-hud/) |
@@ -371,7 +376,7 @@
 | [xwk-911/rulehook](https://github.com/xwk-911/rulehook) | 22 | 一个自然语言策略文件，为 Claude Code、Codex 和 Cursor 提供提示词执行钩子。 | [SAFE](https://agentskillshub.top/skill/xwk-911/rulehook/) |
 | [Moviw/codex-statusline](https://github.com/Moviw/codex-statusline) | 21 | Codex CLI 和 Claude Code 状态栏：上下文、5小时/每周配额及重置时间、令牌。 | [CAUTION](https://agentskillshub.top/skill/Moviw/codex-statusline/) |
 | [safe-agentic-world/nomos](https://github.com/safe-agentic-world/nomos) | 21 | Claude Code/Codex 拒绝钩子：按 Git 规则检查调用；--dangerously-skip-permissions 仍生效，拒绝不可解析命令… | [SAFE](https://agentskillshub.top/skill/safe-agentic-world/nomos/) |
-| [kmkarakaya/qwen-subagent-for-claude](https://github.com/kmkarakaya/qwen-subagent-for-claude) | 19 | 让本地免费模型 (Qwen Code) 在你的仓库中编写代码，同时由 Claude 规划任务并检查结果 | [SAFE](https://agentskillshub.top/skill/kmkarakaya/qwen-subagent-for-claude/) |
+| [kmkarakaya/qwen-subagent-for-claude](https://github.com/kmkarakaya/qwen-subagent-for-claude) | 20 | 让本地免费模型 (Qwen Code) 在你的仓库中编写代码，同时由 Claude 规划任务并检查结果 | [SAFE](https://agentskillshub.top/skill/kmkarakaya/qwen-subagent-for-claude/) |
 | [ticpu/ccusage-statusline-rs](https://github.com/ticpu/ccusage-statusline-rs) | 17 | Claude Code 使用状态栏的 Rust 实现。 | [CAUTION](https://agentskillshub.top/skill/ticpu/ccusage-statusline-rs/) |
 | [vincent-k2026/codachi](https://github.com/vincent-k2026/codachi) | 15 | 住在 Claude Code 状态栏中的电子宠物 | [SAFE](https://agentskillshub.top/skill/vincent-k2026/codachi/) |
 | [artischocki/agent-usage-tmux](https://github.com/artischocki/agent-usage-tmux) | 14 | tmux 状态栏中的 Claude / Codex 使用量 | [SAFE](https://agentskillshub.top/skill/artischocki/agent-usage-tmux/) |
@@ -419,4 +424,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-19。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-20。

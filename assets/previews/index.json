@@ -79,6 +79,16 @@
   "file": "event4u-app__agent-config.gif",
   "still": "event4u-app__agent-config.jpg"
  },
+ "itailiors/donewell": {
+  "repo": "itailiors/donewell",
+  "url": "https://raw.githubusercontent.com/itailiors/donewell/HEAD/assets/demo.gif",
+  "alt": "DoneWell on a test repo: it asks for a brief, blocks an edit until the brief exi",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 54032,
+  "file": "itailiors__donewell.gif",
+  "still": "itailiors__donewell.jpg"
+ },
  "jcpsimmons/claude-eta-statusline": {
   "repo": "jcpsimmons/claude-eta-statusline",
   "url": "https://raw.githubusercontent.com/jcpsimmons/claude-eta-statusline/HEAD/docs/screenshot.png",
