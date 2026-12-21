@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "source": "https://agentskillshub.top/best/claude-code-hooks/",
  "kinds": [
   {
@@ -37,7 +37,7 @@
   {
    "repo_full_name": "disler/claude-code-hooks-mastery",
    "path": null,
-   "stars": 4015,
+   "stars": 4017,
    "description": "Master Claude Code Hooks",
    "kind": "hooks",
    "security_grade": "safe",
@@ -57,7 +57,7 @@
   {
    "repo_full_name": "karanb192/claude-code-hooks",
    "path": null,
-   "stars": 606,
+   "stars": 607,
    "description": "🪝 Claude Code hooks + an installable plugin marketplace: safety, cost, observability, productivity.",
    "kind": "hooks",
    "security_grade": "safe",
@@ -87,7 +87,7 @@
   {
    "repo_full_name": "nesaminua/claude-code-lsp-enforcement-kit",
    "path": null,
-   "stars": 415,
+   "stars": 417,
    "description": "Hooks that force Claude Code to use LSP instead of Grep for code navigation. Saves   ~80% tokens",
    "kind": "hooks",
    "security_grade": "safe",
@@ -435,6 +435,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "itailiors/donewell",
+   "path": null,
+   "stars": 11,
+   "description": "A Claude Code setup that won't say done until it has checked: a short brief before edits, proof before \"done\", handoffs for long sessions.",
+   "kind": "hooks",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "renefichtmueller/claude-code-hardened",
    "path": null,
    "stars": 11,
@@ -455,16 +465,6 @@
    "license": null
   },
   {
-   "repo_full_name": "itailiors/donewell",
-   "path": null,
-   "stars": 9,
-   "description": "A Claude Code setup that won't say done until it has checked: a short brief before edits, proof before \"done\", handoffs for long sessions.",
-   "kind": "hooks",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "shaominngqing/bark-claude-code-hook",
    "path": null,
    "stars": 9,
@@ -472,6 +472,16 @@
    "kind": "hooks",
    "security_grade": "safe",
    "language": "Rust",
+   "license": null
+  },
+  {
+   "repo_full_name": "tarekziade/claude-tools",
+   "path": null,
+   "stars": 9,
+   "description": "Hooks and tools for Claude Code",
+   "kind": "hooks",
+   "security_grade": "safe",
+   "language": "Python",
    "license": null
   },
   {
@@ -493,16 +503,6 @@
    "security_grade": "safe",
    "language": "TypeScript",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "tarekziade/claude-tools",
-   "path": null,
-   "stars": 8,
-   "description": "Hooks and tools for Claude Code",
-   "kind": "hooks",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": null
   },
   {
    "repo_full_name": "MohammedAtya/guardrail-forge",
@@ -557,7 +557,7 @@
   {
    "repo_full_name": "VoltAgent/awesome-claude-code-subagents",
    "path": null,
-   "stars": 27426,
+   "stars": 27450,
    "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
    "kind": "subagents",
    "security_grade": "safe",
@@ -717,7 +717,7 @@
   {
    "repo_full_name": "jarrodwatts/claude-hud",
    "path": null,
-   "stars": 29424,
+   "stars": 29427,
    "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
    "kind": "statusline",
    "security_grade": "safe",
@@ -727,7 +727,7 @@
   {
    "repo_full_name": "sirmalloc/ccstatusline",
    "path": null,
-   "stars": 13824,
+   "stars": 13826,
    "description": "🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more.",
    "kind": "statusline",
    "security_grade": "safe",
@@ -737,7 +737,7 @@
   {
    "repo_full_name": "Haleclipse/CCometixLine",
    "path": null,
-   "stars": 3594,
+   "stars": 3595,
    "description": "Claude Code statusline tool written in Rust",
    "kind": "statusline",
    "security_grade": "safe",
@@ -757,7 +757,7 @@
   {
    "repo_full_name": "GaoSSR/best-claude-hud",
    "path": null,
-   "stars": 910,
+   "stars": 911,
    "description": "Minimal Claude Code statusline HUD powered by Rust.",
    "kind": "statusline",
    "security_grade": "safe",
@@ -937,7 +937,7 @@
   {
    "repo_full_name": "videvjs/claude-statusline",
    "path": null,
-   "stars": 66,
+   "stars": 67,
    "description": "Custom status line for Claude Code — folder, git branch, model, context & rate limits",
    "kind": "statusline",
    "security_grade": "safe",
@@ -1105,6 +1105,16 @@
    "license": null
   },
   {
+   "repo_full_name": "stepanowon/zcar-statusline",
+   "path": null,
+   "stars": 28,
+   "description": "A Claude Code statusline plugin that puts KITT's red scanner from Knight Rider in your terminal. The more tokens you burn, the faster it sweeps. Shows session tokens and cost, with a campfire or candle mode for fire-gazing. Also works with Codex CLI (experimental).",
+   "kind": "statusline",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "hell0github/claude-statusline",
    "path": null,
    "stars": 27,
@@ -1149,16 +1159,6 @@
    "path": null,
    "stars": 25,
    "description": "A statusline for Claude Code showing real-time usage limits and weekly tracking",
-   "kind": "statusline",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "stepanowon/zcar-statusline",
-   "path": null,
-   "stars": 24,
-   "description": "A Claude Code statusline plugin that puts KITT's red scanner from Knight Rider in your terminal. The more tokens you burn, the faster it sweeps. Shows session tokens and cost, with a campfire or candle mode for fire-gazing. Also works with Codex CLI (experimental).",
    "kind": "statusline",
    "security_grade": "safe",
    "language": "TypeScript",
@@ -1708,7 +1708,7 @@
    "repo_full_name": "pete-builds/claude-code-statusline",
    "path": null,
    "stars": 5,
-   "description": "Labeled-row status bar for the Claude Code TUI — context usage, billing tier, git status, weather, and session metrics",
+   "description": "Superseded by pete-builds/claude-code-statusline-pill. Labeled-row status bar for the Claude Code TUI.",
    "kind": "statusline",
    "security_grade": "caution",
    "language": "Shell",
@@ -1757,7 +1757,7 @@
   {
    "repo_full_name": "diet103/claude-code-infrastructure-showcase",
    "path": null,
-   "stars": 10057,
+   "stars": 10056,
    "description": "Examples of my Claude Code infrastructure with skill auto-activation, hooks, and agents",
    "kind": "collection",
    "security_grade": "safe",
@@ -1767,7 +1767,7 @@
   {
    "repo_full_name": "WorldFlowAI/everything-claude-code",
    "path": null,
-   "stars": 7632,
+   "stars": 7669,
    "description": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
    "kind": "collection",
    "security_grade": "safe",
@@ -1777,7 +1777,7 @@
   {
    "repo_full_name": "parcadei/Continuous-Claude-v3",
    "path": null,
-   "stars": 3965,
+   "stars": 3964,
    "description": "Context management for Claude Code. Hooks maintain state via ledgers and handoffs. MCP execution without context pollution. Agent orchestration with isolated context windows.",
    "kind": "collection",
    "security_grade": "safe",
@@ -1787,7 +1787,7 @@
   {
    "repo_full_name": "0xSteph/pentest-ai-agents",
    "path": null,
-   "stars": 2591,
+   "stars": 2594,
    "description": "Turn Claude Code into your offensive security research assistant. Specialized AI subagents for authorized penetration testing plan engagements, analyze recon, research exploits, build detections, audit STIGs, and write reports.",
    "kind": "collection",
    "security_grade": "safe",
@@ -1797,7 +1797,7 @@
   {
    "repo_full_name": "0xfurai/claude-code-subagents",
    "path": null,
-   "stars": 1036,
+   "stars": 1037,
    "description": "A comprehensive collection of 100+ production-ready development subagents for Claude Code",
    "kind": "collection",
    "security_grade": "safe",
@@ -1807,7 +1807,7 @@
   {
    "repo_full_name": "sangrokjung/claude-forge",
    "path": null,
-   "stars": 907,
+   "stars": 909,
    "description": "oh-my-zsh for Claude Code — 16 agents, 35 commands, 32 skills, 21 safety hooks in one install. v4.0 adds an adversarial review loop: a second agent that never sees the first one's reasoning. MIT.",
    "kind": "collection",
    "security_grade": "safe",
@@ -1907,7 +1907,7 @@
   {
    "repo_full_name": "prime-radiant-inc/toolsmith",
    "path": null,
-   "stars": 131,
+   "stars": 132,
    "description": "Stops coding agents from writing throwaway helper scripts: a toolsmith subagent builds and catalogs reusable tools",
    "kind": "collection",
    "security_grade": "safe",
@@ -1997,7 +1997,7 @@
   {
    "repo_full_name": "ChanMeng666/claude-code-audio-hooks",
    "path": null,
-   "stars": 93,
+   "stars": 94,
    "description": "【Every star you give feeds a hungry developer's motivation!⭐️】 🔊 echook — AI-operated audio notifications for Claude Code, Cursor IDE & Codex CLI — 39 hook events, voice + chime themes, TTS, webhooks, rate-limit alerts, a status line that follows the subagent you are viewing. Tell your AI agent to install — natural language forever after.",
    "kind": "collection",
    "security_grade": "safe",
@@ -2077,7 +2077,7 @@
   {
    "repo_full_name": "tintinweb/pi-subagents",
    "path": null,
-   "stars": 1561,
+   "stars": 1564,
    "description": "Claude Code like Sub-Agents & Workflow Orchestration for Pi — parallel execution, live widget, fleet view, custom agent types, mid-run steering, claude compatible dynamic workflows and more ...",
    "kind": "tooling",
    "security_grade": "safe",
@@ -2117,7 +2117,7 @@
   {
    "repo_full_name": "tmck-code/yet-another-statusline",
    "path": null,
-   "stars": 248,
+   "stars": 249,
    "description": "A statusline for Claude Code inspired by terminal monitor programs",
    "kind": "tooling",
    "security_grade": "safe",
@@ -2267,7 +2267,7 @@
   {
    "repo_full_name": "sathish316/pied-piper",
    "path": null,
-   "stars": 82,
+   "stars": 83,
    "description": "Pied Piper is a team of AI SubAgents that can autonomously/semi-autonomously work on long-running or complex coding tasks with full End-to-end tracking and human-in-the-loop approvals. Subagents can run on Claude Code, Coding CLIs that support SubAgents, Docker, Cloud Desktop etc.",
    "kind": "tooling",
    "security_grade": "safe",
@@ -2307,7 +2307,7 @@
   {
    "repo_full_name": "PsChina/deepseek-as-subagent",
    "path": null,
-   "stars": 64,
+   "stars": 65,
    "description": "Run DeepSeek as a real sub-agent inside Claude Code / Codex CLI — with its own 7-tool agent loop, workspace-scoped file access, and bounded Bash.",
    "kind": "tooling",
    "security_grade": "safe",
@@ -2652,7 +2652,7 @@
    "kind": "tooling",
    "security_grade": "safe",
    "language": "Rust",
-   "license": "MIT"
+   "license": "NOASSERTION"
   },
   {
    "repo_full_name": "Kiterlin/agy-hud",
