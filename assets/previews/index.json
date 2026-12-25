@@ -139,6 +139,16 @@
   "file": "sdcenter0__usage-line.jpg",
   "still": "sdcenter0__usage-line.jpg"
  },
+ "smrafiz/claude-supercharger": {
+  "repo": "smrafiz/claude-supercharger",
+  "url": "https://raw.githubusercontent.com/smrafiz/claude-supercharger/HEAD/assets/demo/claude.gif",
+  "alt": "A real Claude Code session: Supercharger asks before an rm -rf that would lose u",
+  "score": 2.75,
+  "type": "image/gif",
+  "bytes": 2072197,
+  "file": "smrafiz__claude-supercharger.gif",
+  "still": "smrafiz__claude-supercharger.jpg"
+ },
  "stepanowon/zcar-statusline": {
   "repo": "stepanowon/zcar-statusline",
   "url": "https://raw.githubusercontent.com/stepanowon/zcar-statusline/HEAD/images/scanner.gif",
